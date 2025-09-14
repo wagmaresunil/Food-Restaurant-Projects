@@ -1,0 +1,3 @@
+cdnjs.com->search: font->font-awesome (copy link tag)
+https://fontawesome.com/->Search (magnifying glass) copy paste in div
+https://fontawesome.com/->bars->copy code snippest->paste in div
